@@ -1,0 +1,306 @@
+
+<!-- Sell form for listing details, media preview, and publishing. -->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5EF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/sellBackButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center_vertical"
+            android:text="‹  Back to Home"
+            android:textColor="#29251F"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="SELL YOUR PIECE"
+            android:textColor="#29251F"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Give your pre-loved fashion a new story."
+            android:textColor="#9C7B3E"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="ITEM DETAILS"
+            android:textColor="#29251F"
+            android:textStyle="bold"
+            android:textSize="17sp"/>
+
+        <!-- Fields for the item and seller details. -->
+        <EditText
+            android:id="@+id/sellName"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:background="#EEE6D6"
+            android:padding="14dp"
+            android:hint="Item name"
+            android:inputType="textCapWords"
+            android:textColor="#29251F"
+            android:textColorHint="#83796B"/>
+
+        <EditText
+            android:id="@+id/sellSellerName"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:background="#EEE6D6"
+            android:padding="14dp"
+            android:hint="Seller name"
+            android:inputType="textPersonName|textCapWords"
+            android:maxLength="80"
+            android:textColor="#29251F"
+            android:textColorHint="#83796B"/>
+
+        <EditText
+            android:id="@+id/sellPrice"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:background="#EEE6D6"
+            android:padding="14dp"
+            android:hint="Price in CAD"
+            android:inputType="numberDecimal"
+            android:textColor="#29251F"
+            android:textColorHint="#83796B"/>
+
+        <EditText
+            android:id="@+id/sellSize"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:background="#EEE6D6"
+            android:padding="14dp"
+            android:hint="Size (S, M, L, etc.)"
+            android:inputType="textCapCharacters"
+            android:textColor="#29251F"
+            android:textColorHint="#83796B"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:labelFor="@id/sellCategory"
+            android:text="@string/sell_label_category"
+            android:textColor="#655C4F"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <!-- Drop-downs for category, condition, style, and city. -->
+        <Spinner
+            android:id="@+id/sellCategory"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/sell_dropdown_background"
+            android:paddingStart="12dp"
+            android:paddingEnd="44dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:labelFor="@id/sellCondition"
+            android:text="@string/sell_label_condition"
+            android:textColor="#655C4F"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+        <Spinner
+            android:id="@+id/sellCondition"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/sell_dropdown_background"
+            android:paddingStart="12dp"
+            android:paddingEnd="44dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:labelFor="@id/sellStyle"
+            android:text="@string/sell_label_style"
+            android:textColor="#655C4F"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+        <Spinner
+            android:id="@+id/sellStyle"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/sell_dropdown_background"
+            android:paddingStart="12dp"
+            android:paddingEnd="44dp"/>
+
+        <!-- City selection for the listing location -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:labelFor="@id/sellCity"
+            android:text="@string/sell_label_city"
+            android:textColor="#655C4F"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+        <Spinner
+            android:id="@+id/sellCity"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/sell_dropdown_background"
+            android:paddingStart="12dp"
+            android:paddingEnd="44dp"/>
+
+        <EditText
+            android:id="@+id/sellDescription"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:layout_marginTop="12dp"
+            android:background="#EEE6D6"
+            android:gravity="top"
+            android:padding="14dp"
+            android:hint="Describe your item..."
+            android:inputType="textMultiLine"
+            android:textColor="#29251F"
+            android:textColorHint="#83796B"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <!-- Choose a photo or video from the device. -->
+            <Button
+                android:id="@+id/sellChoosePhoto"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/sell_choose_photo"
+                android:textAllCaps="false"
+                android:backgroundTint="#EEE6D6"
+                android:textColor="#29251F" />
+
+            <Button
+                android:id="@+id/sellChooseVideo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="@string/sell_choose_video"
+                android:textAllCaps="false"
+                android:backgroundTint="#EEE6D6"
+                android:textColor="#29251F" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Open the camera to take a photo or record a clip. -->
+            <Button
+                android:id="@+id/sellTakePhoto"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/take_listing_photo"
+                android:textAllCaps="false"
+                android:backgroundTint="#EEE6D6"
+                android:textColor="#29251F" />
+            <Button
+                android:id="@+id/sellRecordVideo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="@string/record_listing_video"
+                android:textAllCaps="false"
+                android:backgroundTint="#EEE6D6"
+                android:textColor="#29251F" />
+        </LinearLayout>
+
+        <!-- Show the selected photo and let the seller remove it. -->
+        <ImageView
+            android:id="@+id/sellPhotoPreview"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:contentDescription="Selected listing photo"
+            android:scaleType="fitCenter"
+            android:visibility="gone"/>
+
+        <Button
+            android:id="@+id/sellRemovePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#EEE6D6"
+            android:text="@string/remove_listing_photo"
+            android:textAllCaps="false"
+            android:textColor="#29251F"
+            android:visibility="gone" />
+
+        <!-- Play the selected video and its audio before publishing. -->
+        <VideoView
+            android:id="@+id/sellVideoPreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:contentDescription="Selected listing video"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/sellRemoveVideo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remove video"
+            android:textAllCaps="false"
+            android:visibility="gone"
+                android:backgroundTint="#EEE6D6"
+                android:textColor="#29251F" />
+
+        <!-- Starts validation and saves the listing when the form is ready. -->
+        <Button
+            android:id="@+id/publishItemButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#B89B5E"
+            android:text="Publish Item"
+            android:textAllCaps="false"
+            android:textColor="#29251F"
+            android:textSize="17sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="Published listings are visible to signed-in Marketplace users."
+            android:textColor="#655C4F"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+</ScrollView>
